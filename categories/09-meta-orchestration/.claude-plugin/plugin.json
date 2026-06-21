@@ -1,0 +1,25 @@
+{
+  "name": "th-meta",
+  "version": "1.1.0",
+  "description": "Agent coordination and meta-programming - multi-agent orchestration, workflow automation, and safe refactor governance. Works best with other TH plugins installed.",
+  "author": {
+    "name": "Taran & Hrishi",
+    "url": "https://github.com/taran-hrishi"
+  },
+  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "license": "MIT",
+  "agents": [
+    "./automation-architect.md",
+    "./agent-installer.md",
+    "./agent-organizer.md",
+    "./codebase-orchestrator.md",
+    "./context-manager.md",
+    "./error-coordinator.md",
+    "./it-ops-orchestrator.md",
+    "./knowledge-synthesizer.md",
+    "./multi-agent-coordinator.md",
+    "./performance-monitor.md",
+    "./task-distributor.md",
+    "./workflow-orchestrator.md"
+  ]
+}

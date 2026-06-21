@@ -1,0 +1,31 @@
+{
+  "name": "th-qa-sec",
+  "version": "1.2.0",
+  "description": "Testing, security, and code quality experts - code review, penetration testing, QA automation, and UI flow validation",
+  "author": {
+    "name": "Taran & Hrishi",
+    "url": "https://github.com/taran-hrishi"
+  },
+  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "license": "MIT",
+  "agents": [
+    "./accessibility-tester.md",
+    "./ad-security-reviewer.md",
+    "./ai-writing-auditor.md",
+    "./architect-reviewer.md",
+    "./chaos-engineer.md",
+    "./code-reviewer.md",
+    "./compliance-auditor.md",
+    "./debugger.md",
+    "./error-detective.md",
+    "./gdpr-ccpa-compliance.md",
+    "./penetration-tester.md",
+    "./performance-engineer.md",
+    "./pr-pipeline.md",
+    "./powershell-security-hardening.md",
+    "./qa-expert.md",
+    "./security-auditor.md",
+    "./test-automator.md",
+    "./ui-ux-tester.md"
+  ]
+}

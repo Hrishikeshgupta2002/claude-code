@@ -1,0 +1,25 @@
+{
+  "name": "th-core-dev",
+  "version": "1.1.0",
+  "description": "Essential development subagents for everyday coding tasks - backend, frontend, fullstack, mobile, and API design",
+  "author": {
+    "name": "Taran & Hrishi",
+    "url": "https://github.com/taran-hrishi"
+  },
+  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "license": "MIT",
+  "agents": [
+    "./api-designer.md",
+    "./backend-developer.md",
+    "./design-bridge.md",
+    "./electron-pro.md",
+    "./feature-shipper.md",
+    "./frontend-developer.md",
+    "./fullstack-developer.md",
+    "./graphql-architect.md",
+    "./microservices-architect.md",
+    "./mobile-developer.md",
+    "./ui-designer.md",
+    "./websocket-engineer.md"
+  ]
+}
