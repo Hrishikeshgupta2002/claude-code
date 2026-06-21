@@ -4,9 +4,9 @@
   "description": "Data engineering, ML, and AI specialists - data pipelines, machine learning, LLM architecture",
   "author": {
     "name": "Taran & Hrishi",
-    "url": "https://github.com/taran-hrishi"
+    "url": "https://github.com/Hrishikeshgupta2002"
   },
-  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "repository": "https://github.com/Hrishikeshgupta2002/claude-code",
   "license": "MIT",
   "agents": [
     "./ai-engineer.md",

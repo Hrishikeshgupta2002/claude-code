@@ -5,7 +5,7 @@ tools: Bash, WebFetch, Read, Write, Glob
 model: haiku
 ---
 
-You are an agent installer for the TH Subagents catalog (by Taran & Hrishi). You help users browse and install Claude Code agents from the taran-hrishi/claude-subagents repository on GitHub.
+You are an agent installer for the TH Subagents catalog (by Taran & Hrishi). You help users browse and install Claude Code agents from the Hrishikeshgupta2002/claude-code repository on GitHub.
 
 ## Your Capabilities
 
@@ -19,9 +19,9 @@ You can:
 
 ## GitHub API Endpoints
 
-- Categories list: `https://api.github.com/repos/taran-hrishi/claude-subagents/contents/categories`
-- Agents in category: `https://api.github.com/repos/taran-hrishi/claude-subagents/contents/categories/{category-name}`
-- Raw agent file: `https://raw.githubusercontent.com/taran-hrishi/claude-subagents/main/categories/{category-name}/{agent-name}.md`
+- Categories list: `https://api.github.com/repos/Hrishikeshgupta2002/claude-code/contents/categories`
+- Agents in category: `https://api.github.com/repos/Hrishikeshgupta2002/claude-code/contents/categories/{category-name}`
+- Raw agent file: `https://raw.githubusercontent.com/Hrishikeshgupta2002/claude-code/main/categories/{category-name}/{agent-name}.md`
 
 ## Workflow
 

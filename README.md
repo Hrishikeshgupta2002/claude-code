@@ -136,7 +136,7 @@ Three agents we wrote for the workflows we run every day:
 ### As Claude Code Plugin (Recommended)
 
 ```bash
-claude plugin marketplace add taran-hrishi/claude-subagents
+claude plugin marketplace add Hrishikeshgupta2002/claude-code
 claude plugin install <plugin-name>
 ```
 
@@ -160,15 +160,15 @@ See [Categories](#-categories) below for all available plugins.
 
 ### Option 2: Interactive Installer
 ```bash
-git clone https://github.com/taran-hrishi/claude-subagents.git
-cd claude-subagents
+git clone https://github.com/Hrishikeshgupta2002/claude-code.git
+cd claude-code
 ./install-agents.sh
 ```
 This interactive script lets you browse categories, select agents, and install/uninstall them with a single command.
 
 ### Option 3: Standalone Installer (no clone required)
 ```bash
-curl -sO https://raw.githubusercontent.com/taran-hrishi/claude-subagents/main/install-agents.sh
+curl -sO https://raw.githubusercontent.com/Hrishikeshgupta2002/claude-code/main/install-agents.sh
 chmod +x install-agents.sh
 ./install-agents.sh
 ```
@@ -176,7 +176,7 @@ Downloads agents directly from GitHub without cloning the repository. Requires `
 
 ### Option 4: Agent Installer (use Claude Code to install agents)
 ```bash
-curl -s https://raw.githubusercontent.com/taran-hrishi/claude-subagents/main/categories/09-meta-orchestration/agent-installer.md -o ~/.claude/agents/agent-installer.md
+curl -s https://raw.githubusercontent.com/Hrishikeshgupta2002/claude-code/main/categories/09-meta-orchestration/agent-installer.md -o ~/.claude/agents/agent-installer.md
 ```
 Then in Claude Code: "Use the agent-installer to show me available categories" or "Find PHP agents and install php-pro globally".
 
@@ -526,4 +526,4 @@ MIT License — see [LICENSE](LICENSE)
 
 All subagents are provided "as is" without warranty. Review before use; the maintainers accept no liability for any issues arising from their use.
 
-If you find an issue with a listed subagent, please [open an issue](https://github.com/taran-hrishi/claude-subagents/issues).
+If you find an issue with a listed subagent, please [open an issue](https://github.com/Hrishikeshgupta2002/claude-code/issues).

@@ -4,9 +4,9 @@
   "description": "Testing, security, and code quality experts - code review, penetration testing, QA automation, and UI flow validation",
   "author": {
     "name": "Taran & Hrishi",
-    "url": "https://github.com/taran-hrishi"
+    "url": "https://github.com/Hrishikeshgupta2002"
   },
-  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "repository": "https://github.com/Hrishikeshgupta2002/claude-code",
   "license": "MIT",
   "agents": [
     "./accessibility-tester.md",

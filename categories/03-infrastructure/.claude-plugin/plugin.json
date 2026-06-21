@@ -4,9 +4,9 @@
   "description": "DevOps, cloud, and deployment specialists - Kubernetes, Terraform, AWS, Azure, GCP, and SRE",
   "author": {
     "name": "Taran & Hrishi",
-    "url": "https://github.com/taran-hrishi"
+    "url": "https://github.com/Hrishikeshgupta2002"
   },
-  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "repository": "https://github.com/Hrishikeshgupta2002/claude-code",
   "license": "MIT",
   "agents": [
     "./azure-infra-engineer.md",

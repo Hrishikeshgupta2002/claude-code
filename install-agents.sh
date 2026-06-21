@@ -24,8 +24,8 @@ INSTALL_MODE=""  # "global" or "local"
 SOURCE_MODE=""  # "local" or "remote"
 
 # GitHub API configuration
-GITHUB_API_BASE="https://api.github.com/repos/taran-hrishi/claude-subagents/contents"
-GITHUB_RAW_BASE="https://raw.githubusercontent.com/taran-hrishi/claude-subagents/main"
+GITHUB_API_BASE="https://api.github.com/repos/Hrishikeshgupta2002/claude-code/contents"
+GITHUB_RAW_BASE="https://raw.githubusercontent.com/Hrishikeshgupta2002/claude-code/main"
 
 # Cache for remote data
 REMOTE_CATEGORIES=()

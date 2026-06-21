@@ -4,9 +4,9 @@
   "description": "Language-specific expert agents with deep framework knowledge - Python, TypeScript, Go, Rust, Java, and more",
   "author": {
     "name": "Taran & Hrishi",
-    "url": "https://github.com/taran-hrishi"
+    "url": "https://github.com/Hrishikeshgupta2002"
   },
-  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "repository": "https://github.com/Hrishikeshgupta2002/claude-code",
   "license": "MIT",
   "agents": [
     "./angular-architect.md",

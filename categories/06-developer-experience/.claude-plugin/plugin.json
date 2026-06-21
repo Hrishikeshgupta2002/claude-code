@@ -4,9 +4,9 @@
   "description": "Tooling and developer productivity experts - CLI tools, documentation, README generation, and DX optimization",
   "author": {
     "name": "Taran & Hrishi",
-    "url": "https://github.com/taran-hrishi"
+    "url": "https://github.com/Hrishikeshgupta2002"
   },
-  "repository": "https://github.com/taran-hrishi/claude-subagents",
+  "repository": "https://github.com/Hrishikeshgupta2002/claude-code",
   "license": "MIT",
   "agents": [
     "./build-engineer.md",

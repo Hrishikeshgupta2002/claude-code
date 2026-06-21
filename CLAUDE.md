@@ -75,7 +75,7 @@ Project agents override global agents with the same name.
 ## Plugins
 
 ```bash
-claude plugin marketplace add taran-hrishi/claude-subagents
+claude plugin marketplace add Hrishikeshgupta2002/claude-code
 claude plugin install th-meta    # orchestration + automation-architect
 claude plugin install th-core-dev
 ```

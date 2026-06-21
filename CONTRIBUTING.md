@@ -80,7 +80,7 @@ Tools are Claude Code skills that enhance the catalog experience (discovery, bro
 
 ### Pull Request Process
 
-1. Fork [taran-hrishi/claude-subagents](https://github.com/taran-hrishi/claude-subagents)
+1. Fork [Hrishikeshgupta2002/claude-code](https://github.com/Hrishikeshgupta2002/claude-code)
 2. Create a feature branch (`git checkout -b feature/new-subagent`)
 3. Add your subagent following the template
 4. Update ALL required locations:
