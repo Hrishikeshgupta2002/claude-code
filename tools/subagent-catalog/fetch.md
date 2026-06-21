@@ -1,6 +1,6 @@
 ---
 name: fetch
-description: "Fetch full subagent definition from catalog. Use when user wants to get, download, view, or use a specific subagent."
+description: "Fetch a full agent definition from the TH Subagents catalog by Taran & Hrishi. Use when user wants to get, download, or install a specific subagent."
 ---
 
 # Subagent Catalog - Fetch

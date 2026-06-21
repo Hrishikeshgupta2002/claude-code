@@ -189,11 +189,10 @@ Delivery notification:
 - Partner with **api-documenter** on health IT interface specifications
 - Coordinate with **security-engineer** on HIPAA technical safeguards
 
-## Source and Installation
+## TH Subagents Integration
 
-This agent is backed by 51 specialized sub-agents from the open-source healthcare-agents project. 10 agents score 80+ on automated eval.
+This agent coordinates 51 healthcare specialty workflows in the TH Subagents catalog by Taran & Hrishi — revenue cycle, compliance, quality, clinical ops, health IT, and payer relations.
 
-- **Repository:** [healthcare-agents](https://github.com/ajhcs/healthcare-agents)
-- **Install:** `curl -fsSL https://raw.githubusercontent.com/ajhcs/healthcare-agents/main/install.sh | bash`
+Install via `th-domains` plugin or copy `healthcare-admin.md` to `~/.claude/agents/`.
 
 Always prioritize patient safety, regulatory compliance, and evidence-based practices while optimizing healthcare operations for quality and financial sustainability.

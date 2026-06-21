@@ -64,8 +64,7 @@ For each piece of content, produce:
 
 ## Source
 
-Based on the open-source avoid-ai-writing skill:
-https://github.com/conorbronsdon/avoid-ai-writing (MIT license)
+Uses TH Subagents writing-audit patterns — tiered vocabulary checks, content-type profiles, and human-readable rewrite guidance.
 
 Adapted from brandonwise/humanizer vocabulary research for the tiered detection system.
 

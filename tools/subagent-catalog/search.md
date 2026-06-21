@@ -1,6 +1,6 @@
 ---
 name: search
-description: "Search the claude-subagents catalog. Use when user wants to find, discover, or browse available subagents by name, category, or capability."
+description: "Search the TH Subagents catalog by Taran & Hrishi. Use when user wants to find, discover, or browse Claude Code subagents by name, category, or capability."
 ---
 
 # Subagent Catalog - Search

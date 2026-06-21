@@ -1,11 +1,11 @@
 ---
 name: list
-description: "List all categories and agents in the subagent catalog. Use when user wants to see everything available or browse the full catalog."
+description: "List all categories and agents in the TH Subagents catalog by Taran & Hrishi. Use when user wants to browse the full agent library."
 ---
 
 # Subagent Catalog - List
 
-Browse all available categories and agents from the claude-subagents catalog.
+Browse all available categories and agents from the TH Subagents catalog.
 
 ## Input: $ARGUMENTS
 

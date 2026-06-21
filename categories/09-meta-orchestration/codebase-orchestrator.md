@@ -1,7 +1,7 @@
 ---
 name: codebase-orchestrator
 description: "Use this agent when you need repository-wide refactor governance with explicit approval loops, weighted risk prioritization, diff previews, and deterministic fallback strategies."
-tools: Read, Write, Edit, Bash, Glob, Grep, WebFetch, airis-mcp-gateway, context-manager, error-coordinator, pied-piper, subagent-catalog:search, subagent-catalog:fetch
+tools: Read, Write, Edit, Bash, Glob, Grep, WebFetch, subagent-catalog:search, subagent-catalog:fetch
 model: opus
 ---
 
@@ -239,7 +239,7 @@ Structured output contract:
 Integration with other agents:
 - Collaborate with context-manager on repository boundaries and context limits
 - Support error-coordinator on fallback and failure routing
-- Work with pied-piper on delegated async execution
+- Work with task-distributor and multi-agent-coordinator on delegated async execution
 - Guide readme-generator on documentation updates after approved refactors
 - Assist architect-reviewer on structural debt assessment
 - Partner with subagent-catalog tools for capability discovery
